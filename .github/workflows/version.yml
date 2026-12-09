@@ -95,7 +95,7 @@ jobs:
           persist-credentials: ${{ steps.gate.outputs.tag == 'true' }}
       - name: Calculate the version and push its exact tag when this run tags
         id: gitversion
-        uses: michielvha/gitversion-tag-action@4e32ff0e81b5a0933e1cf25c4848a7490d4fe0bf # v7.0.6
+        uses: michielvha/gitversion-tag-action@c404e130cd8075e7e78a5192e2355356bc25357c # v7.0.9
         with:
           prefix: v
           configFilePath: ${{ inputs.config-file-path }}
